@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Piring Luar (Hijau - Bentuk C) -->
+    <path
+        android:pathData="M65,28 A32,32 0 1,0 65,72"
+        android:strokeColor="#4D5D3F"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+
+    <!-- Piring Dalam (Hijau - Bentuk C) -->
+    <path
+        android:pathData="M55,40 A18,18 0 1,0 55,60"
+        android:strokeColor="#4D5D3F"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+
+    <!-- Garpu (Hijau) -->
+    <!-- Gagang -->
+    <path
+        android:pathData="M78,45 V85"
+        android:strokeColor="#4D5D3F"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <!-- Gigi Garpu -->
+    <path
+        android:pathData="M73,20 V45 M78,20 V45 M83,20 V45"
+        android:strokeColor="#4D5D3F"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <!-- Dasar Kepala Garpu -->
+    <path
+        android:pathData="M73,45 H83"
+        android:strokeColor="#4D5D3F"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+
+    <!-- Aksen Emas (Dua lengkungan di kanan) -->
+    <path
+        android:pathData="M65,62 Q72,58 72,50"
+        android:strokeColor="#D1916B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M72,72 Q82,65 82,50"
+        android:strokeColor="#D1916B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+</vector>
