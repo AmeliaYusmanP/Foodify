@@ -43,7 +43,7 @@ Aplikasi ini dibangun menggunakan teknologi Android modern untuk memastikan stab
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/username/foodify.git
+   git clone https://github.com/AmeliaYusmanP/Foodify.git
    ```
 2. **Buka di Android Studio**
    Tunggu hingga proses *Gradle Sync* selesai.
@@ -61,4 +61,4 @@ Aplikasi ini dibangun menggunakan teknologi Android modern untuk memastikan stab
 
 ---
 
-Developed with ❤️ by **Amelia Yusman Pramudita**
+Developed by **Amelia Yusman Pramudita**
